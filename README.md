@@ -2,6 +2,10 @@
 > 这个是我的`Rust`个人学习笔记，我的学习来源是来自[Rust官方书籍](https://doc.rust-lang.org/book/)，
 > 我觉得仅仅只是阅读官方文档不足以让自己快速地去记住`Rust`知识，所以我根据我学到的去写一篇Rust文档深度学习或者给未来的自己（某天忘记了）。
 
+# 学习工具
+1. [运行网站](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024) 👈
+2. [中文学习网站](https://kaisery.github.io/trpl-zh-cn/ch02-00-guessing-game-tutorial.html) 👈
+
 # 开始学习
 1. [猜数游戏](猜数游戏.md)
 2. [基本语法](基本语法.md)
