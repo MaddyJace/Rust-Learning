@@ -6,6 +6,8 @@
 1. [Rust运行网站](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024) 👈
 2. [中文学习网站](https://kaisery.github.io/trpl-zh-cn/ch02-00-guessing-game-tutorial.html) 👈
 
+<a href="https://onecompiler.com/rust" target="_blank" rel="noopener noreferrer">OneCompiler Rust 在线编译器</a>
+
 # 开始学习
 1. [猜数游戏](猜数游戏.md)
 2. [基本语法](基本语法.md)
